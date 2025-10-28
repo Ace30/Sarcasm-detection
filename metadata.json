@@ -1,0 +1,5 @@
+{
+  "name": "Code-Mix Sarcasm Detector",
+  "description": "An intelligent app that detects sarcasm in code-mixed text (e.g., Hinglish, Spanglish) using the Gemini API. Enter a sentence and the AI will analyze its nuances to determine if it's sarcastic, providing an explanation and a confidence score.",
+  "requestFramePermissions": []
+}
